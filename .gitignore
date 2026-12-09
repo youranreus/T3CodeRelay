@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Local configs / secrets (never commit personal IPs, keys, or env files)
+*.env
+*.pem
+*.key
+*.pub
+*.plist
+id_ed25519*
+.env*
+
+# Logs & temporary files
+*.log
+*.err
+*.tmp
+/tmp/

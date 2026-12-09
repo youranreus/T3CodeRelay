@@ -1,0 +1,4 @@
+interface:
+  display_name: "T3CodeRelay"
+  short_description: "配置、配对与排障 T3 Code 自建 SSH 反向隧道远程访问方案"
+  default_prompt: "帮我配置或排查 T3CodeRelay（VPS + SSH 反向隧道 + Caddy/Nginx + macOS launchd）远程访问链路"
